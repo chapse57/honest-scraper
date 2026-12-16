@@ -1,6 +1,6 @@
 # Scrape run report
 
-- Started: 2026-12-15 15:25:29
+- Started: 2026-12-16 09:30:17
 - Duration: 62.2s
 - robots.txt: robots.txt returned 404 -> no rules, all allowed
 - Listing pages crawled: 3
