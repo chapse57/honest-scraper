@@ -1,12 +1,12 @@
 # JS scrape report (quotes.toscrape.com/js)
 
-- Started: 2026-12-19 23:53:24
+- Started: 2026-12-21 00:24:28
 - robots.txt: robots.txt returned 404 -> no rules, all allowed
 
 | Strategy | Pages | Quotes | Failures | Requests | Time |
 |---|---|---|---|---|---|
-| api | 3 | 30 | 0 | 3 | 2.0s |
-| rendered | 3 | 30 | 0 | 3 | 2.5s |
+| api | 3 | 30 | 0 | 3 | 2.1s |
+| rendered | 3 | 30 | 0 | 3 | 2.8s |
 
 ## Cross-check (api vs rendered)
 
